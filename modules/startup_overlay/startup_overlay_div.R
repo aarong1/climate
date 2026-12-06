@@ -54,11 +54,11 @@ style = "
     justify-content: center;
     align-items: center;
     z-index: 10041;
-  ", div(style = 'overflow:hidden; background-color:rgb(255, 203, 47);;margin:10px;border-radius:15px;height:100%;width:100%;display:flex;justify-content:center;align-items:center;flex-direction:column;',
+  ", div(style = 'overflow:hidden; background:linear-gradient(210deg,rgb(76, 176, 255) 1%,rgb(255, 203, 47) 35%,orange 75%, rgb(250, 76, 55) 99%);margin:10px;border-radius:15px;height:100%;width:100%;display:flex;justify-content:center;align-items:center;flex-direction:column;',
               
          # rgb(122,236,244)
          button_block(border = 'white',
-                      h1(class = 'hello','Population Health Modelling')
+                      h1(class = 'hello text-white','Population Health Modelling')
                       ),
          #div(style='display:block;position:absolute;justify-content:start;top:50px;left:50px;gap:20px;',
               #img(style= '',src = 'img/pha_logo_0.png', width = '120px;'),

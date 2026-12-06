@@ -26,7 +26,8 @@
 .progress1 {
     width: 0;
     height: 100%;
-    background-color: rgb(122,236,244);
+    background-color: rgb(255, 203, 47);
+    /* rgb(122,236,244); */ 
     animation: fill1 2s ease 3s 1 forwards;
     z-index:1001;
 }
