@@ -39,6 +39,9 @@ source('./components/scenarios_div.R')
 source('./components/hatched_sub_title.R')
 source("helpers/update_echarts_dependencies.R")
 
+
+
+
 lapply(ls(globalenv()), function(x){
   y <<- x
   obj <- get(x)
@@ -55,7 +58,7 @@ lapply(ls(globalenv()), function(x){
       #                        script = paste0(obj$x$theme, ".js")
       # )
       
-      obj$dependencies[[1]] <-  htmltools::htmlDependency(name = obj$x$theme, version = "1.0.0", 
+      obj$dependencies[[length(obj$dependencies)]] <-  htmltools::htmlDependency(name = obj$x$theme, version = "1.0.0", 
                                                           src = system.file("htmlwidgets/lib/echarts-6.0.0/themes", package = "echarts4r"),
                                                           script = paste0(obj$x$theme, ".js")
       )
@@ -64,9 +67,27 @@ lapply(ls(globalenv()), function(x){
       # x<<-obj
       # print (obj)
       assign(x, obj, envir = globalenv())
-    }}
+    }
+  
+# if(uk_geo_map$dependencies[[2]]$src$file){
+#     
+#     obj$dependencies[[1]] <-  htmltools::htmlDependency(name = obj$x$theme, version = "1.0.0", 
+#                                                                                src = system.file("htmlwidgets/lib/echarts-6.0.0", package = "echarts4r"),
+#                                                                                script = paste0(obj$x$theme, ".js")
+#     )
+#     assign(x, obj, envir = globalenv())
+# 
+#     }
+  }
   
 })
+
+# "/cloud/lib/x86_64-pc-linux-gnu-library/4.5/echarts-6.0.0"
+# "echarts-world-1.0.0"
+uk_geo_map$obj$dependencies[[1]] <-  htmltools::htmlDependency(name = "echarts-world", version = "1.0.0", 
+                                                               src = system.file("htmlwidgets/lib/echarts-6.0.0", package = "echarts4r"),
+                                                               script = paste0("world", ".js")
+                                                               )
 
 print('#################################')
 print(system.file(package = "sparkline"))
@@ -837,7 +858,7 @@ div(style = 'padding-left:13%;',
                                     ),
                                 # tags$span("describe"),
                                 div(class = 'py-5 mx-5 shadow-sm',
-                                    # uk_geo_map
+                                    uk_geo_map
                                     ),
     
                                 div(id = "stroke_sex", class = "pt-5", 
