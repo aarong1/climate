@@ -837,7 +837,7 @@ div(style = 'padding-left:13%;',
                                     ),
                                 # tags$span("describe"),
                                 div(class = 'py-5 mx-5 shadow-sm',
-                                    uk_geo_map
+                                    # uk_geo_map
                                     ),
     
                                 div(id = "stroke_sex", class = "pt-5", 
