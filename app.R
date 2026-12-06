@@ -25,7 +25,7 @@ library(rsconnect)
 li = tags$li
 ul = tags$ul
 
-load('save_plts.RData')
+load('save_plts.RData',envir = globalenv() )
 
 
 system("ls -lh")        # list files
